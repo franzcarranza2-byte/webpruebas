@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:;"
+  />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#F6911D" />
+
+  <title>Reservar Mesa — Punto Criollo Restaurante Campestre</title>
+  <meta
+    name="description"
+    content="Reserva tu mesa en Punto Criollo Restaurante Campestre (La Cría, Pátapo - Chiclayo) y pre-ordena tus platos. Enviamos tu reserva directo por WhatsApp al 992 522 576."
+  />
+  <link rel="canonical" href="https://puntocriollo.pe/reservas.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_PE" />
+  <meta property="og:site_name" content="Punto Criollo — Restaurante Campestre" />
+  <meta property="og:title" content="Reservar Mesa — Punto Criollo" />
+  <meta
+    property="og:description"
+    content="Asegura tu mesa y pre-ordena tus platos. Atención todos los días de 9:00 a. m. a 7:00 p. m."
+  />
+  <meta property="og:image" content="assets/images/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Reservar Mesa — Punto Criollo" />
+  <meta name="twitter:image" content="assets/images/og-image.jpg" />
+
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon-64.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Punto Criollo Restaurante Campestre - Ir al inicio">
+        <picture>
+          <source srcset="assets/images/logo-punto-criollo.webp" type="image/webp" />
+          <img
+            src="assets/images/logo-punto-criollo.png"
+            alt="Punto Criollo — Restaurante Campestre"
+            width="513"
+            height="358"
+            class="brand-logo"
+          />
+        </picture>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#historia">Nosotros</a></li>
+          <li><a href="index.html#carta">La Carta</a></li>
+          <li><a href="index.html#experiencia">Espacios</a></li>
+          <li><a href="index.html#resenas">Opiniones</a></li>
+          <li><a href="index.html#ubicacion">Ubicación</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <span class="status-pill" id="header-status-pill" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="header-status-text">09:00 – 19:00</span>
+        </span>
+        <a href="#reservas" class="btn btn--primary btn--sm">Reservar Mesa</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Abrir menú de navegación"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menú móvil">
+    <a href="index.html#historia" class="mobile-nav-link">Nosotros</a>
+    <a href="index.html#carta" class="mobile-nav-link">La Carta</a>
+    <a href="index.html#experiencia" class="mobile-nav-link">Espacios &amp; Galería</a>
+    <a href="index.html#resenas" class="mobile-nav-link">Opiniones</a>
+    <a href="index.html#ubicacion" class="mobile-nav-link">Ubicación &amp; Horarios</a>
+    <a href="index.html#faq" class="mobile-nav-link">Preguntas Frecuentes</a>
+    <a href="#reservas" class="btn btn--primary btn--full">Reservar por WhatsApp</a>
+  </div>
+
+  <main id="main-content">
+    <section class="section section--sand" id="reservas">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Reserva Directa por WhatsApp</span>
+          <h1 class="section-title">Asegura tu mesa en Punto Criollo.</h1>
+          <p class="section-lead">
+            Completa tus datos (y si deseas, pre-ordena tus platos) para abrir WhatsApp con el mensaje listo al
+            <strong>992 522 576</strong>, generando tu código de reserva.
+          </p>
+        </div>
+
+        <div class="reservation-layout">
+          <div class="card-panel">
+            <form id="reservation-form" novalidate>
+              <div class="hp-field" aria-hidden="true">
+                <label for="res-website">No llenar este campo</label>
+                <input type="text" id="res-website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="res-date">Fecha</label>
+                  <input type="date" id="res-date" name="date" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="res-guests">Personas</label>
+                  <select id="res-guests" name="guests" required>
+                    <option value="1">1 persona</option>
+                    <option value="2" selected>2 personas</option>
+                    <option value="3">3 personas</option>
+                    <option value="4">4 personas</option>
+                    <option value="5">5 personas</option>
+                    <option value="6">6 personas</option>
+                    <option value="8">7–8 personas</option>
+                    <option value="12">9–15 personas (Grupo familiar)</option>
+                  </select>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <fieldset class="slot-fieldset">
+                    <legend>Horario disponible (9:00 a. m. – 7:00 p. m.)</legend>
+                    <input type="hidden" id="res-time" name="time" value="" required />
+                    <div class="slot-groups" id="time-slots-container" role="radiogroup" aria-label="Horarios disponibles"></div>
+                    <div class="special-date-banner is-hidden" id="special-date-banner" role="status"></div>
+                    <span class="slot-legend"><span class="slot-legend-dot" aria-hidden="true"></span> Horario de mayor concurrencia</span>
+                  </fieldset>
+                </div>
+
+                <div class="form-field">
+                  <label for="res-zone">Ambiente preferido</label>
+                  <select id="res-zone" name="zone" required></select>
+                </div>
+
+                <div class="form-field">
+                  <label for="res-occasion">Ocasión</label>
+                  <select id="res-occasion" name="occasion">
+                    <option value="Almuerzo familiar / casual">Almuerzo familiar / casual</option>
+                    <option value="Cumpleaños">Cumpleaños</option>
+                    <option value="Reunión con amigos">Reunión con amigos</option>
+                    <option value="Almuerzo corporativo">Almuerzo corporativo</option>
+                    <option value="Celebración especial">Celebración especial</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="res-name">Nombre completo</label>
+                  <input
+                    type="text"
+                    id="res-name"
+                    name="name"
+                    placeholder="Ej. Carlos Mendoza"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="res-phone">Celular / WhatsApp</label>
+                  <input
+                    type="tel"
+                    id="res-phone"
+                    name="phone"
+                    placeholder="999 000 000"
+                    autocomplete="tel"
+                    required
+                  />
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="res-email">Correo electrónico (opcional)</label>
+                  <input
+                    type="email"
+                    id="res-email"
+                    name="email"
+                    placeholder="tu@correo.com"
+                    autocomplete="email"
+                  />
+                </div>
+
+                <div class="form-field form-field--full">
+                  <div class="preorder-box">
+                    <label for="preorder-dish" class="preorder-title">Pre-ordenar platos o rondas para agilizar tu atención (opcional)</label>
+                    <div class="preorder-row">
+                      <select id="preorder-dish" aria-label="Seleccionar plato para pre-ordenar"></select>
+                      <button type="button" class="btn btn--outline btn--sm" id="preorder-add-btn">+ Agregar plato</button>
+                    </div>
+                    <div class="preorder-chips" id="preorder-chips" aria-live="polite"></div>
+                    <div class="preorder-total is-hidden" id="preorder-total"></div>
+                  </div>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="res-notes">Alergias o indicaciones adicionales (opcional)</label>
+                  <textarea
+                    id="res-notes"
+                    name="notes"
+                    rows="2"
+                    placeholder="Ej. Mesa bajo sombra, silla para niño, sin ají..."
+                  ></textarea>
+                </div>
+              </div>
+
+              <label class="form-consent">
+                <input type="checkbox" id="res-consent" required />
+                <span>
+                  Acepto el uso de mis datos para gestionar esta reserva por WhatsApp conforme a la
+                  <button type="button" class="link-inline" data-open-modal="privacidad">Política de Privacidad</button>.
+                </span>
+              </label>
+
+              <p class="form-error" id="res-error" role="alert"></p>
+
+              <div class="mt-15">
+                <button type="submit" class="btn btn--primary btn--full" id="res-submit-btn">
+                  Confirmar y Enviar por WhatsApp
+                </button>
+              </div>
+            </form>
+
+            <!-- Confirmation View -->
+            <div class="confirmation-box" id="reservation-confirmation" aria-live="polite">
+              <span class="eyebrow">¡Reserva Preparada!</span>
+              <h3 class="section-title section-title--sm">
+                Te esperamos en Punto Criollo
+              </h3>
+              <div class="confirmation-code" id="conf-code">PC-0000</div>
+              <div class="confirmation-summary" id="conf-summary"></div>
+              <p class="sidebar-note mb-14" id="conf-wa-hint">
+                Si WhatsApp no se abrió automáticamente, pulsa el botón para enviar tu reserva al restaurante.
+              </p>
+              <div class="confirmation-actions">
+                <a
+                  href="#reservas"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary btn--sm"
+                  id="conf-whatsapp-btn"
+                >
+                  Enviar ahora por WhatsApp<span class="sr-only"> (se abre en una pestaña nueva)</span>
+                </a>
+                <button type="button" class="btn btn--outline btn--sm" id="conf-ics-btn">
+                  Añadir al Calendario (.ics)
+                </button>
+                <button type="button" class="btn btn--outline btn--sm" id="conf-new-btn">
+                  Hacer otra reserva
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sidebar: Info + Mis Reservas -->
+          <aside class="reservations-sidebar">
+            <div class="card-panel card-panel--compact">
+              <h3 class="sidebar-title">Información de Reservas</h3>
+              <ul class="sidebar-list">
+                <li>Atención todos los días de <strong>9:00 a. m. a 7:00 p. m.</strong></li>
+                <li>La confirmación final se realiza directamente por <strong>WhatsApp al 992 522 576</strong>.</li>
+                <li>Para grupos grandes o platos especiales (ej. Cuy Frito o Rondas), puedes pre-ordenarlos desde el formulario.</li>
+              </ul>
+            </div>
+
+            <div class="card-panel card-panel--compact">
+              <div class="saved-header-row">
+                <h3 class="sidebar-title">Tus Códigos Vigentes</h3>
+                <button type="button" class="btn-clear-history is-hidden" id="clear-saved-reservations">Borrar historial</button>
+              </div>
+              <p class="sidebar-note">
+                Solo guardamos código, fecha, hora y zona por 7 días en este navegador (sin guardar tu teléfono ni correo).
+              </p>
+              <div class="saved-reservations-list" id="saved-reservations-list"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <picture>
+            <source srcset="assets/images/logo-punto-criollo-dark.webp" type="image/webp" />
+            <img
+              src="assets/images/logo-punto-criollo-dark.png"
+              alt="Punto Criollo — Restaurante Campestre"
+              width="513"
+              height="358"
+              class="brand-logo brand-logo--footer"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <p class="footer-desc">
+            Los mejores platos, el mejor sabor y la mejor experiencia, solo aquí en Punto Criollo.
+            Todos los días de 9:00 a. m. a 7:00 p. m.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Explorar</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#historia">Nosotros</a></li>
+            <li><a href="index.html#carta">La Carta</a></li>
+            <li><a href="index.html#experiencia">Espacios &amp; Galería</a></li>
+            <li><a href="#reservas">Reservar por WhatsApp</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contacto &amp; Redes</h3>
+          <ul class="footer-links">
+            <li>Pampa La Victoria Anx. La Cría Mza. A Lote S/N</li>
+            <li>Ref.: Frente al Grifo Petroperú, Sector La Cría</li>
+            <li><a href="tel:+51992522576" data-brand="phoneHref">Tel / WhatsApp: 992 522 576</a></li>
+            <li><a href="mailto:puntocriollo.restcampestre@gmail.com" data-brand="emailHref">puntocriollo.restcampestre@gmail.com</a></li>
+            <li>
+              <a href="https://www.instagram.com/puntocriollo.restaurant/" target="_blank" rel="noopener noreferrer">
+                Instagram: @puntocriollo.restaurant<span class="sr-only"> (se abre en una pestaña nueva)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/restaurantecampestrepuntocriollo" target="_blank" rel="noopener noreferrer">
+                Facebook: Punto Criollo Restaurante Campestre<span class="sr-only"> (se abre en una pestaña nueva)</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Información</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#ubicacion">Horarios &amp; Mapa</a></li>
+            <li><a href="index.html#faq">Preguntas Frecuentes</a></li>
+            <li><button type="button" class="footer-link-btn" data-open-modal="alergenos">Información de Alérgenos</button></li>
+            <li><button type="button" class="footer-link-btn" data-open-modal="privacidad">Política de Privacidad</button></li>
+            <li><button type="button" class="footer-link-btn" data-open-modal="reclamaciones">Libro de Reclamaciones Virtual</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="footer-year"></span> Punto Criollo Restaurante Campestre S.A.C. Todos los derechos reservados.</span>
+        <span>Tomar bebidas alcohólicas en exceso es dañino · Sector La Cría, Lambayeque</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/51992522576?text=Hola%20Punto%20Criollo%2C%20quisiera%20hacer%20una%20consulta%20o%20reserva."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Escribir por WhatsApp a Punto Criollo (se abre en una pestaña nueva)"
+    title="Consultar por WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.08c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.24.59.82 2.02.89 2.17.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.69-.17 1.37z" />
+    </svg>
+  </a>
+
+  <!-- Legal / Info Modal -->
+  <div class="modal" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="info-modal-close" aria-label="Cerrar ventana">&times;</button>
+      <h3 id="info-modal-title">Información</h3>
+      <div id="info-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Scripts (locales con defer, cero dependencias externas) -->
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
